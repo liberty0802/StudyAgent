@@ -46,6 +46,9 @@
 4. 通过 `StreamingResponse`（`text/event-stream`）依次推送 `sources` → `chunk` → `done` 事件。
 5. 前端用 `fetch` + `ReadableStream` 手动解析 SSE（`EventSource` 不支持 POST），实现打字机渲染与来源折叠展示。
 
+ <img width="1438" height="726" alt="image" src="https://github.com/user-attachments/assets/6b785591-c452-482a-a004-3636cd4e27c7" />
+
+
 ## 🛠️ 技术栈
 
 | 层 | 技术 |
